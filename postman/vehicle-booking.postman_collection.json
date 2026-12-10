@@ -1,0 +1,476 @@
+{
+  "client": "Thunder Client",
+  "collectionName": "Vehicle Booking API",
+  "dateExported": "2026-12-10T08:42:38.577Z",
+  "version": "1.2",
+  "folders": [
+    {
+      "_id": "effbc30e-0634-439b-afc8-07b143661583",
+      "name": "Health",
+      "containerId": "",
+      "created": "2026-12-10T08:42:38.577Z",
+      "sortNum": 10000
+    },
+    {
+      "_id": "0f216a2d-a54e-4ab6-b61c-bdf92d0dfa02",
+      "name": "Auth",
+      "containerId": "",
+      "created": "2026-12-10T08:42:38.577Z",
+      "sortNum": 20000
+    },
+    {
+      "_id": "0156adb1-8f00-42eb-9692-2505f68720e4",
+      "name": "Users",
+      "containerId": "",
+      "created": "2026-12-10T08:42:38.577Z",
+      "sortNum": 30000
+    },
+    {
+      "_id": "d31cebe4-b256-401f-b2a0-361bffd1ea5f",
+      "name": "Vehicles",
+      "containerId": "",
+      "created": "2026-12-10T08:42:38.577Z",
+      "sortNum": 40000
+    },
+    {
+      "_id": "35d429eb-903e-427e-9a85-93757ff3f351",
+      "name": "Bookings",
+      "containerId": "",
+      "created": "2026-12-10T08:42:38.577Z",
+      "sortNum": 50000
+    }
+  ],
+  "requests": [
+    {
+      "_id": "1eb50030-a2f6-4c92-9662-f892195ed4fe",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "effbc30e-0634-439b-afc8-07b143661583",
+      "name": "Health check",
+      "url": "http://localhost:5000/api/health",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "043c4213-311e-4bf7-a3a8-0b88c48ae68d",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "0f216a2d-a54e-4ab6-b61c-bdf92d0dfa02",
+      "name": "Register",
+      "url": "http://localhost:5000/api/auth/register",
+      "method": "POST",
+      "sortNum": 30000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"name\": \"Nakul\",\n  \"email\": \"nakul@example.com\",\n  \"password\": \"Secret123\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "f771768f-e15d-415e-bc3c-4b3b4f8bdafc",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "0f216a2d-a54e-4ab6-b61c-bdf92d0dfa02",
+      "name": "Login (user)",
+      "url": "http://localhost:5000/api/auth/login",
+      "method": "POST",
+      "sortNum": 40000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"email\": \"user@example.com\",\n  \"password\": \"User@12345\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "f0af2a52-937c-4160-8df3-f801321c9acd",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "0f216a2d-a54e-4ab6-b61c-bdf92d0dfa02",
+      "name": "Login (admin)",
+      "url": "http://localhost:5000/api/auth/login",
+      "method": "POST",
+      "sortNum": 50000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"email\": \"admin@vehiclebook.com\",\n  \"password\": \"Admin@12345\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "56bceb63-2dd8-4acd-8133-49784f536951",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "0f216a2d-a54e-4ab6-b61c-bdf92d0dfa02",
+      "name": "Get my profile",
+      "url": "http://localhost:5000/api/auth/me",
+      "method": "GET",
+      "sortNum": 60000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDIiLCJyb2xlIjoidXNlciIsImlhdCI6MTc5Njg5MTkyMCwiZXhwIjoxODI4NDI3OTIwfQ._4RoJwnJ6_MHW5kAS-8ID_7rHyBrep180OSmk2Sfavs"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "43016e3b-66a3-4821-9a71-a40f927114a2",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "0156adb1-8f00-42eb-9692-2505f68720e4",
+      "name": "Update my profile",
+      "url": "http://localhost:5000/api/users/me",
+      "method": "PATCH",
+      "sortNum": 70000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDIiLCJyb2xlIjoidXNlciIsImlhdCI6MTc5Njg5MTkyMCwiZXhwIjoxODI4NDI3OTIwfQ._4RoJwnJ6_MHW5kAS-8ID_7rHyBrep180OSmk2Sfavs"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"name\": \"Demo User Updated\",\n  \"phone\": \"9876543210\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "7d9d73a9-55b0-4dab-a545-656022e35d5e",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "0156adb1-8f00-42eb-9692-2505f68720e4",
+      "name": "List users (admin)",
+      "url": "http://localhost:5000/api/users",
+      "method": "GET",
+      "sortNum": 80000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDEiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3OTY4OTE5MjAsImV4cCI6MTgyODQyNzkyMH0.KMpKPQmgeVC0k5wEplo36W_IKwj5NZnB4T-ho2b8YKo"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "1d556ca5-c96a-4846-a71f-c4e822cbcf63",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "0156adb1-8f00-42eb-9692-2505f68720e4",
+      "name": "Change user role (admin)",
+      "url": "http://localhost:5000/api/users/00000000-0000-4000-8000-000000000003/role",
+      "method": "PATCH",
+      "sortNum": 90000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDEiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3OTY4OTE5MjAsImV4cCI6MTgyODQyNzkyMH0.KMpKPQmgeVC0k5wEplo36W_IKwj5NZnB4T-ho2b8YKo"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"role\": \"admin\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "2052b97b-d337-4e3b-bd56-fc1c4dbc3c1a",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "d31cebe4-b256-401f-b2a0-361bffd1ea5f",
+      "name": "List vehicles",
+      "url": "http://localhost:5000/api/vehicles",
+      "method": "GET",
+      "sortNum": 100000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "0e9a6d85-3b63-42f5-af7d-0023e5710210",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "d31cebe4-b256-401f-b2a0-361bffd1ea5f",
+      "name": "Filter vehicles (SUV, cheapest first)",
+      "url": "http://localhost:5000/api/vehicles?type=suv&sortBy=pricePerDay&order=asc",
+      "method": "GET",
+      "sortNum": 110000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [],
+      "params": [
+        {
+          "name": "type",
+          "value": "suv",
+          "isPath": false
+        },
+        {
+          "name": "sortBy",
+          "value": "pricePerDay",
+          "isPath": false
+        },
+        {
+          "name": "order",
+          "value": "asc",
+          "isPath": false
+        }
+      ],
+      "tests": []
+    },
+    {
+      "_id": "c5814bd4-4408-4864-b463-098a1a6f8442",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "d31cebe4-b256-401f-b2a0-361bffd1ea5f",
+      "name": "Get vehicle by id",
+      "url": "http://localhost:5000/api/vehicles/00000000-0000-4000-8000-000000000102",
+      "method": "GET",
+      "sortNum": 120000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "fd42daa7-215f-468b-8a66-5c0235d496af",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "d31cebe4-b256-401f-b2a0-361bffd1ea5f",
+      "name": "Check availability",
+      "url": "http://localhost:5000/api/vehicles/00000000-0000-4000-8000-000000000101/availability?startDate=2027-01-10&endDate=2027-01-13",
+      "method": "GET",
+      "sortNum": 130000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [],
+      "params": [
+        {
+          "name": "startDate",
+          "value": "2027-01-10",
+          "isPath": false
+        },
+        {
+          "name": "endDate",
+          "value": "2027-01-13",
+          "isPath": false
+        }
+      ],
+      "tests": []
+    },
+    {
+      "_id": "c5993bfa-caa2-481e-b36c-4abb2e983274",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "d31cebe4-b256-401f-b2a0-361bffd1ea5f",
+      "name": "Add vehicle (admin)",
+      "url": "http://localhost:5000/api/vehicles",
+      "method": "POST",
+      "sortNum": 140000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDEiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3OTY4OTE5MjAsImV4cCI6MTgyODQyNzkyMH0.KMpKPQmgeVC0k5wEplo36W_IKwj5NZnB4T-ho2b8YKo"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"name\": \"Demo Bike\",\n  \"brand\": \"Bajaj\",\n  \"model\": \"Pulsar\",\n  \"type\": \"bike\",\n  \"year\": 2024,\n  \"seats\": 2,\n  \"transmission\": \"manual\",\n  \"fuel\": \"petrol\",\n  \"pricePerDay\": 700,\n  \"licensePlate\": \"KA05ZZ1234\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "868d7da6-954f-4a76-b1b1-64a580666092",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "d31cebe4-b256-401f-b2a0-361bffd1ea5f",
+      "name": "Update vehicle - PUT (admin)",
+      "url": "http://localhost:5000/api/vehicles/00000000-0000-4000-8000-000000000108",
+      "method": "PUT",
+      "sortNum": 150000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDEiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3OTY4OTE5MjAsImV4cCI6MTgyODQyNzkyMH0.KMpKPQmgeVC0k5wEplo36W_IKwj5NZnB4T-ho2b8YKo"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"pricePerDay\": 2500\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "63dbd86c-9eab-4bea-a790-ac3d681ffd3e",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "d31cebe4-b256-401f-b2a0-361bffd1ea5f",
+      "name": "Delete vehicle (admin)",
+      "url": "http://localhost:5000/api/vehicles/00000000-0000-4000-8000-000000000107",
+      "method": "DELETE",
+      "sortNum": 160000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDEiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3OTY4OTE5MjAsImV4cCI6MTgyODQyNzkyMH0.KMpKPQmgeVC0k5wEplo36W_IKwj5NZnB4T-ho2b8YKo"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "6cfe4e77-2484-43fb-844a-d15474bdb5f8",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "35d429eb-903e-427e-9a85-93757ff3f351",
+      "name": "Create booking (user)",
+      "url": "http://localhost:5000/api/bookings",
+      "method": "POST",
+      "sortNum": 170000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDIiLCJyb2xlIjoidXNlciIsImlhdCI6MTc5Njg5MTkyMCwiZXhwIjoxODI4NDI3OTIwfQ._4RoJwnJ6_MHW5kAS-8ID_7rHyBrep180OSmk2Sfavs"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"vehicleId\": \"00000000-0000-4000-8000-000000000101\",\n  \"startDate\": \"2027-01-10\",\n  \"endDate\": \"2027-01-13\",\n  \"notes\": \"Airport pickup\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "44dab754-9ee7-45c0-ac5f-6fcf1c438a07",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "35d429eb-903e-427e-9a85-93757ff3f351",
+      "name": "My bookings (user)",
+      "url": "http://localhost:5000/api/bookings/my",
+      "method": "GET",
+      "sortNum": 180000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDIiLCJyb2xlIjoidXNlciIsImlhdCI6MTc5Njg5MTkyMCwiZXhwIjoxODI4NDI3OTIwfQ._4RoJwnJ6_MHW5kAS-8ID_7rHyBrep180OSmk2Sfavs"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "4e2cd031-a922-41fa-a6cb-e5e4dfeab019",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "35d429eb-903e-427e-9a85-93757ff3f351",
+      "name": "Get booking by id (user)",
+      "url": "http://localhost:5000/api/bookings/00000000-0000-4000-8000-000000000201",
+      "method": "GET",
+      "sortNum": 190000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDIiLCJyb2xlIjoidXNlciIsImlhdCI6MTc5Njg5MTkyMCwiZXhwIjoxODI4NDI3OTIwfQ._4RoJwnJ6_MHW5kAS-8ID_7rHyBrep180OSmk2Sfavs"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "baa5800f-5a40-4819-b33f-2bbf3d55198a",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "35d429eb-903e-427e-9a85-93757ff3f351",
+      "name": "All bookings (admin)",
+      "url": "http://localhost:5000/api/bookings",
+      "method": "GET",
+      "sortNum": 200000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDEiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3OTY4OTE5MjAsImV4cCI6MTgyODQyNzkyMH0.KMpKPQmgeVC0k5wEplo36W_IKwj5NZnB4T-ho2b8YKo"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "929089d1-dc8f-42d7-8d94-18e35199d5bb",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "35d429eb-903e-427e-9a85-93757ff3f351",
+      "name": "Confirm booking (admin)",
+      "url": "http://localhost:5000/api/bookings/00000000-0000-4000-8000-000000000201/status",
+      "method": "PATCH",
+      "sortNum": 210000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDEiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3OTY4OTE5MjAsImV4cCI6MTgyODQyNzkyMH0.KMpKPQmgeVC0k5wEplo36W_IKwj5NZnB4T-ho2b8YKo"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"status\": \"confirmed\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "1c2cb70a-de24-4965-9e18-9dc10851ad46",
+      "colId": "c3adaafb-5f61-4e1f-bc36-f9a559dcc3b2",
+      "containerId": "35d429eb-903e-427e-9a85-93757ff3f351",
+      "name": "Cancel booking (user)",
+      "url": "http://localhost:5000/api/bookings/00000000-0000-4000-8000-000000000201/cancel",
+      "method": "PATCH",
+      "sortNum": 220000,
+      "created": "2026-12-10T08:42:38.577Z",
+      "modified": "2026-12-10T08:42:38.577Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDIiLCJyb2xlIjoidXNlciIsImlhdCI6MTc5Njg5MTkyMCwiZXhwIjoxODI4NDI3OTIwfQ._4RoJwnJ6_MHW5kAS-8ID_7rHyBrep180OSmk2Sfavs"
+        }
+      ],
+      "params": [],
+      "tests": []
+    }
+  ]
+}
